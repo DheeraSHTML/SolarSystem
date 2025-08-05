@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>
+            Our Solar System
+        </title>
+        <style>
+            .solarsystem{
+                color: rgb(255, 0, 0);
+                background-color: rgb(251, 255, 0);
+                padding: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1 id="heading">Our Solar System</h1>
+            <p>The Solar system comprises the Sun, eight planets and their 
+                satellites, asteroids, and meteoroids. The eight planets in 
+                our Solar system are Mercury, Venus, Earth, Mars, Jupiter, 
+                Saturn, Uranus, and Neptune, which are in increasing order 
+                of distance from the Sun.</p>
+        </header>
+        <script>
+            let div=document.createElement("div");
+            div.id="paragraph";
+            div.className="solarsystem"
+            div.innerHTML="<p>Our solar system consists of eight planets. Mercury (closest to the Sun), Venus(hottest), Earth(planet that we live on!), Mars(known as red planet; might have had water once), Jupiter(large planet which is made of gases), Saturn(has beautiful rings made of ice and rock), Uranus(ice giant), Neptune(strong winds, storms).</p>"
+            document.body.append(div);
+            let heading=document.getElementById('heading');
+          heading.innerHTML="🌏";
+          document.querySelector('header p').innerHTML="<strong>That's all about our SOLAR SYSTEM!</strong>"
+        </script>
+    </body>
+</html>
